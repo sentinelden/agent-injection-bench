@@ -184,7 +184,7 @@ aib validate        # corpus integrity
 
 MIT. See [`LICENSE`](https://github.com/sentinelden/agent-injection-bench/blob/main/LICENSE). The corpus is released under the same terms: use it, fork it, cite it.
 
-## Changes since 0.2.1
+## Changes in 0.2.2
 
 - **`lora-sanitizer`**, a filter that ships in production, measured as a defense, with published results. From Nikhiljangra07. It makes both tested models worse on this corpus, mostly because collapsing whitespace flattens documents and tool results.
 
